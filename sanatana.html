@@ -66,14 +66,8 @@ p.sub-banner {
 }
 
 .toc {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: center;
-  gap: 0.4em 0.35em;
   margin: 1.3em 0 1.6em;
-  padding: 0.7em 0.5em;
-  text-align: center;
+  padding: 0.7em;
   font-size: 0.98em;
   color: #6f6552;
   background: #f9f4e8;
@@ -81,22 +75,67 @@ p.sub-banner {
   border-bottom: 1px solid #e0d5ba;
 }
 
-.toc .toc-label {
+.toc h2 {
+  margin: 0 0 0.55em;
+  text-align: center;
+  font-size: 1.2em;
+  font-weight: normal;
   color: #54301a;
-  font-weight: bold;
-  margin-right: 0.3em;
+}
+
+.toc table {
+  width: 100%;
+  table-layout: fixed;
+  border-collapse: collapse;
+}
+
+.toc th,
+.toc td {
+  padding: 0.4em 0.5em;
+  border-bottom: 1px dotted #d9cdb2;
+  text-align: left;
+  vertical-align: top;
+  overflow-wrap: anywhere;
+}
+
+.toc thead th {
+  color: #6b3410;
+  background: #efe7d2;
+}
+
+.toc th:first-child,
+.toc th:last-child {
+  width: 22%;
+}
+
+.toc tbody th {
+  text-align: center;
+  font-weight: normal;
+}
+
+.toc tbody tr:last-child th,
+.toc tbody tr:last-child td {
+  border-bottom: 0;
 }
 
 .toc a {
   color: #8a3b16;
   text-decoration: none;
-  padding: 0.15em 0.45em;
-  border-radius: 3px;
 }
 
 .toc a:hover {
   text-decoration: underline;
-  background: #efe7d2;
+}
+
+@media (max-width: 480px) {
+  .toc {
+    padding: 0.6em 0.35em;
+    font-size: 0.92em;
+  }
+  .toc th,
+  .toc td {
+    padding: 0.35em 0.25em;
+  }
 }
 
 .preface {
@@ -305,33 +344,40 @@ p.colo-guj, p.colo-hi, p.colo-ur, p.colo-en {
 <p class="sub-banner" lang="sa">॥ श्रीः ॥ · २५ प्रकरणाः · १७२ श्लोकाः · ॥ श्रीगणेशाय नमः ॥</p>
 </header>
 
-<nav class="toc" aria-label="प्रकरण अनुक्रमणिका">
-<span class="toc-label" lang="sa">प्रकरणाः</span>
-<a href="#prakarana1" lang="sa">1</a>
-<a href="#prakarana2" lang="sa">2</a>
-<a href="#prakarana3" lang="sa">3</a>
-<a href="#prakarana4" lang="sa">4</a>
-<a href="#prakarana5" lang="sa">5</a>
-<a href="#prakarana6" lang="sa">6</a>
-<a href="#prakarana7" lang="sa">7</a>
-<a href="#prakarana8" lang="sa">8</a>
-<a href="#prakarana9" lang="sa">9</a>
-<a href="#prakarana10" lang="sa">10</a>
-<a href="#prakarana11" lang="sa">11</a>
-<a href="#prakarana12" lang="sa">12</a>
-<a href="#prakarana13" lang="sa">13</a>
-<a href="#prakarana14" lang="sa">14</a>
-<a href="#prakarana15" lang="sa">15</a>
-<a href="#prakarana16" lang="sa">16</a>
-<a href="#prakarana17" lang="sa">17</a>
-<a href="#prakarana18" lang="sa">18</a>
-<a href="#prakarana19" lang="sa">19</a>
-<a href="#prakarana20" lang="sa">20</a>
-<a href="#prakarana21" lang="sa">21</a>
-<a href="#prakarana22" lang="sa">22</a>
-<a href="#prakarana23" lang="sa">23</a>
-<a href="#prakarana24" lang="sa">24</a>
-<a href="#prakarana25" lang="sa">25</a>
+<nav class="toc" aria-labelledby="prakarana-index-title">
+<h2 id="prakarana-index-title" lang="sa">प्रकरणानुक्रमणिका</h2>
+<table>
+<thead>
+<tr><th scope="col" lang="sa">प्रकरणम्</th><th scope="col" lang="sa">विषयः</th><th scope="col" lang="sa">श्लोकाः</th></tr>
+</thead>
+<tbody>
+<tr><th scope="row"><a href="#prakarana1" lang="sa">१</a></th><td lang="sa">सत्यम्</td><td lang="sa">१–३</td></tr>
+<tr><th scope="row"><a href="#prakarana2" lang="sa">२</a></th><td lang="sa">धर्माचरणम्</td><td lang="sa">४–१२</td></tr>
+<tr><th scope="row"><a href="#prakarana3" lang="sa">३</a></th><td lang="sa">पितृभक्तिः</td><td lang="sa">१३–२१</td></tr>
+<tr><th scope="row"><a href="#prakarana4" lang="sa">४</a></th><td lang="sa">गुरुभक्तिः</td><td lang="sa">२२–२६</td></tr>
+<tr><th scope="row"><a href="#prakarana5" lang="sa">५</a></th><td lang="sa">शिष्याचरणम्</td><td lang="sa">२७–३१</td></tr>
+<tr><th scope="row"><a href="#prakarana6" lang="sa">६</a></th><td lang="sa">शिक्षणप्रकारः</td><td lang="sa">३२</td></tr>
+<tr><th scope="row"><a href="#prakarana7" lang="sa">७</a></th><td lang="sa">शिष्ययोग्यता</td><td lang="sa">३३</td></tr>
+<tr><th scope="row"><a href="#prakarana8" lang="sa">८</a></th><td lang="sa">उद्योगः</td><td lang="sa">३४</td></tr>
+<tr><th scope="row"><a href="#prakarana9" lang="sa">९</a></th><td lang="sa">श्रेष्ठत्वम्</td><td lang="sa">३५–३६</td></tr>
+<tr><th scope="row"><a href="#prakarana10" lang="sa">१०</a></th><td lang="sa">पुरुषार्थसाधनम्</td><td lang="sa">३७–३८</td></tr>
+<tr><th scope="row"><a href="#prakarana11" lang="sa">११</a></th><td lang="sa">इन्द्रियजयः</td><td lang="sa">३९–४९</td></tr>
+<tr><th scope="row"><a href="#prakarana12" lang="sa">१२</a></th><td lang="sa">क्षमा</td><td lang="sa">५०–५१</td></tr>
+<tr><th scope="row"><a href="#prakarana13" lang="sa">१३</a></th><td lang="sa">अहिंसा</td><td lang="sa">५२–५६</td></tr>
+<tr><th scope="row"><a href="#prakarana14" lang="sa">१४</a></th><td lang="sa">सुखदुःखे</td><td lang="sa">५७–५९</td></tr>
+<tr><th scope="row"><a href="#prakarana15" lang="sa">१५</a></th><td lang="sa">आतिथ्यम्</td><td lang="sa">६०–६५</td></tr>
+<tr><th scope="row"><a href="#prakarana16" lang="sa">१६</a></th><td lang="sa">आप्तरक्षणम्</td><td lang="sa">६६</td></tr>
+<tr><th scope="row"><a href="#prakarana17" lang="sa">१७</a></th><td lang="sa">कन्याविक्रयनिषेधः</td><td lang="sa">६७–६८</td></tr>
+<tr><th scope="row"><a href="#prakarana18" lang="sa">१८</a></th><td lang="sa">स्त्रीषु वर्तनम्</td><td lang="sa">६९–७७</td></tr>
+<tr><th scope="row"><a href="#prakarana19" lang="sa">१९</a></th><td lang="sa">स्त्रीधर्माः</td><td lang="sa">७८–८१</td></tr>
+<tr><th scope="row"><a href="#prakarana20" lang="sa">२०</a></th><td lang="sa">दम्पतीधर्माः</td><td lang="sa">८२–८८</td></tr>
+<tr><th scope="row"><a href="#prakarana21" lang="sa">२१</a></th><td lang="sa">प्रायश्चित्तम्</td><td lang="sa">८९–९१</td></tr>
+<tr><th scope="row"><a href="#prakarana22" lang="sa">२२</a></th><td lang="sa">मोक्षसाधनम्</td><td lang="sa">९२–९८</td></tr>
+<tr><th scope="row"><a href="#prakarana23" lang="sa">२३</a></th><td lang="sa">सदाचरणम्</td><td lang="sa">९९–१३५</td></tr>
+<tr><th scope="row"><a href="#prakarana24" lang="sa">२४</a></th><td lang="sa">राजधर्माः</td><td lang="sa">१३६–१७१</td></tr>
+<tr><th scope="row"><a href="#prakarana25" lang="sa">२५</a></th><td lang="sa">समाप्ताः</td><td lang="sa">१७२</td></tr>
+</tbody>
+</table>
 </nav>
 
 <section class="preface" id="preface">
